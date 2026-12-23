@@ -86,7 +86,11 @@ Replace the middle sentence with something specific from the job ad. After sendi
 
 The Dashboard tab fills in from your rows. At the top you'll see applications sent, interview rate, offers, follow-ups due and jobs you saved but haven't applied to.
 
-![Dashboard with interview rate and jobs by status](dashboard.png)
+<p align="center">
+  <a href="./dashboard.png">
+    <img src="./dashboard.png" alt="Job Application Tracker dashboard in Google Sheets" width="720">
+  </a>
+</p>
 
 Interview rate is the share of your applications that have a first interview date. The table below it splits this by source.
 

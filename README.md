@@ -5,7 +5,7 @@ After a couple of weeks of applying, the details start to blur. A recruiter call
 It's free. You can copy it in Google Sheets or download it as an Excel file.
 
 - [Copy the Google Sheets version](https://docs.google.com/spreadsheets/d/1N6JPBVOBUxWS7VUfwdn73juu9jxI5e8oAsmm8Ke1_i0/copy?usp=sharing)
-- [Download the Excel version](Job%20Search%20Tracker.xlsx)
+- [Download the Excel version](JobSearchTracker.xlsx)
 - [Preview the template](https://docs.google.com/spreadsheets/d/1pGAaInfDCiVb-rBRv7EBOuOeH-rKjREiSETrrhhwkXk/edit?gid=1589125082#gid=1589125082)
 
 We made it, and we also make a free browser extension called Job Tracker. The template works fine without it.

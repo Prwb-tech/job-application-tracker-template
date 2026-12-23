@@ -4,9 +4,9 @@ After a couple of weeks of applying, the details start to blur. A recruiter call
 
 It's free. You can copy it in Google Sheets or download it as an Excel file.
 
-- [Copy the Google Sheets version](https://docs.google.com/spreadsheets/d/YOUR_ID/copy)
+- [Copy the Google Sheets version](https://docs.google.com/spreadsheets/d/1pGAaInfDCiVb-rBRv7EBOuOeH-rKjREiSETrrhhwkXk/copy?usp=sharing)
 - [Download the Excel version](Job%20Search%20Tracker.xlsx)
-- [Preview the template](https://docs.google.com/spreadsheets/d/YOUR_ID/edit?usp=sharing)
+- [Preview the template](https://docs.google.com/spreadsheets/d/1pGAaInfDCiVb-rBRv7EBOuOeH-rKjREiSETrrhhwkXk/edit?gid=1589125082#gid=1589125082)
 
 We made it, and we also make a free browser extension called Job Tracker. The template works fine without it.
 
@@ -181,4 +181,4 @@ Yes, with the status Saved. They don't count toward applications sent or your in
 
 You don't need to rebuild your whole history tonight. Open the job application tracker template, add the five most recent roles and check what the sheet says to do with them.
 
-[Copy the free template](https://docs.google.com/spreadsheets/d/YOUR_ID/copy)
+[Copy the free template](https://docs.google.com/spreadsheets/d/1pGAaInfDCiVb-rBRv7EBOuOeH-rKjREiSETrrhhwkXk/copy?usp=sharing)

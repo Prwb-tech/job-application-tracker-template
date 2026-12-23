@@ -34,6 +34,12 @@ Three columns fill themselves in. **Days quiet** counts the days since you appli
 
 Open the copy link and choose **Make a copy**. The job search Google Sheets template lands in your own Drive, and only you can see what you type unless you share it.
 
+<p align="center">
+  <a href="./start.png">
+    <img src="./start.png" alt="Getting started with the Job Application Tracker template" width="720">
+  </a>
+</p>
+
 ### 1. Save the jobs you want
 
 Add a row as soon as a posting looks interesting. Set the status to **Saved** and paste the link. If the ad has a closing date, put it in **Deadline**. The sheet will show "Apply now" when three days or fewer are left.
